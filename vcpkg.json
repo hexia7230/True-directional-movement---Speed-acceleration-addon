@@ -1,0 +1,11 @@
+{
+  "name": "tspeed",
+  "version": "1.0.0",
+  "dependencies": [
+    "directxtk",
+    "fmt",
+    "rapidcsv",
+    "simpleini",
+    "spdlog"
+  ]
+}
